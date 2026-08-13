@@ -1,0 +1,12 @@
+body {
+    background-color: aliceblue;
+}
+
+h1 {
+    color: black;
+}
+
+.escuro {
+    background-color: black; 
+    color: aliceblue;
+}
